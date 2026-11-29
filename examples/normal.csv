@@ -1,0 +1,8 @@
+timestamp,client,server,qname,qtype
+1780000000,192.0.2.10,192.0.2.53,www.example.com,A
+1780000002,192.0.2.10,192.0.2.53,www.example.com,AAAA
+1780000005,192.0.2.10,192.0.2.53,mail.example.org,A
+1780000008,192.0.2.10,192.0.2.53,example.net,HTTPS
+1780000012,192.0.2.10,192.0.2.53,www.example.com,A
+1780000016,192.0.2.10,192.0.2.53,help.example.org,A
+1780000020,192.0.2.10,192.0.2.53,mail.example.org,AAAA

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-labelledby="title">
+  <title id="title">DNS Sentinel</title>
+  <rect x="2" y="2" width="92" height="92" rx="22" fill="#14283e"/>
+  <path d="M48 18 71 28v17c0 14-9 25-23 33-14-8-23-19-23-33V28Z"
+        fill="none" stroke="#d8e9fa" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M48 38v10m0 0-11 9m11-9 11 9" fill="none" stroke="#75d6bc" stroke-width="3"/>
+  <g fill="#75d6bc">
+    <circle cx="48" cy="37" r="4.5"/>
+    <circle cx="36" cy="58" r="4.5"/>
+    <circle cx="60" cy="58" r="4.5"/>
+  </g>
+</svg>

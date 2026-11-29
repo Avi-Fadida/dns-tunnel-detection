@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="219" viewBox="0 0 960 219" role="img" aria-labelledby="title desc">
+  <title id="title">Why the demo raised a tunnel alert</title>
+  <desc id="desc">The alert window contained eight queries for the same client and domain. The first three had no signal. The next five had distinct suspicious names. On the fifth suspicious name, five of eight queries met both default thresholds and triggered an alert.</desc>
+  <rect x="1" y="1" width="958" height="217" rx="16" fill="#f4f8fa" stroke="#cddce3"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="29" y="38" fill="#14283e" font-size="24" font-weight="750">One alert window for example.org</text>
+    <text x="29" y="64" fill="#436575" font-size="15">Eight queries from one client, in arrival order</text>
+    <path d="M71 119h817" stroke="#a8bac4" stroke-width="2"/>
+    <g fill="#e0e9ee" stroke="#8ca7b4">
+      <circle cx="71" cy="119" r="16"/><circle cx="188" cy="119" r="16"/><circle cx="305" cy="119" r="16"/>
+    </g>
+    <g fill="#fae3b9" stroke="#bf8e45">
+      <circle cx="422" cy="119" r="16"/><circle cx="539" cy="119" r="16"/><circle cx="656" cy="119" r="16"/><circle cx="773" cy="119" r="16"/>
+    </g>
+    <circle cx="890" cy="119" r="20" fill="#943742"/>
+    <g font-size="14" font-weight="700" text-anchor="middle" fill="#14283e">
+      <text x="71" y="124">1</text><text x="188" y="124">2</text><text x="305" y="124">3</text>
+      <text x="422" y="124">4</text><text x="539" y="124">5</text><text x="656" y="124">6</text><text x="773" y="124">7</text>
+      <text x="890" y="124" fill="#fff">8</text>
+    </g>
+    <g font-size="14" font-weight="650">
+      <text x="71" y="161" fill="#436575" text-anchor="middle">No signal</text>
+      <text x="422" y="161" fill="#82571c" text-anchor="middle">Suspicious</text>
+      <text x="890" y="161" fill="#943742" text-anchor="middle">Tunnel alert</text>
+    </g>
+    <text x="29" y="198" fill="#14283e" font-size="16"><tspan font-weight="750">5 distinct suspicious names</tspan> · 62.5% of the window · both alert thresholds met</text>
+  </g>
+</svg>

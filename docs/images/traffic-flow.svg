@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img" aria-labelledby="title desc">
+  <title id="title">How traffic flows through DNS Sentinel</title>
+  <desc id="desc">Packet sources and query logs feed a worker. It runs rolling rules and an optional independent observer. The worker also matches UDP replies for supporting evidence. Findings and evidence appear in the local Flask dashboard and can be logged as JSON Lines.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6.5" refY="4" orient="auto">
+      <path d="M1 1l6 3-6 3" fill="none" stroke="#577485" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="368" rx="18" fill="#f4f8fa" stroke="#cddce3"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="30" y="38" fill="#14283e" font-size="26" font-weight="750">From DNS traffic to dashboard evidence</text>
+    <g fill="#436575" font-size="13" font-weight="700" letter-spacing="1.4">
+      <text x="30" y="85">INPUTS</text><text x="263" y="85">WORKER</text>
+      <text x="438" y="85">ANALYSIS</text><text x="757" y="85">OUTPUT</text>
+    </g>
+    <g fill="none" stroke="#577485" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M222 146h18v59h22"/><path d="M222 268h18v-38h22"/>
+      <path d="M398 204h18v-70h21"/><path d="M398 217h39"/>
+      <path d="M398 230h18v71h21"/>
+      <path d="M704 134h25v65h27"/><path d="M704 217h52"/>
+      <path d="M704 301h25v-66h27"/>
+    </g>
+    <g stroke="#c5d7df" fill="#ffffff">
+      <rect x="30" y="106" width="192" height="80" rx="10"/>
+      <rect x="30" y="228" width="192" height="80" rx="10"/>
+      <rect x="263" y="179" width="135" height="76" rx="10"/>
+      <rect x="438" y="101" width="266" height="66" rx="10"/>
+      <rect x="438" y="184" width="266" height="66" rx="10"/>
+      <rect x="438" y="268" width="266" height="66" rx="10"/>
+    </g>
+    <rect x="757" y="173" width="173" height="90" rx="10" fill="#e1f3ef" stroke="#a8cfc6"/>
+    <g fill="#14283e" font-size="17" font-weight="700">
+      <text x="44" y="134">Packet capture</text><text x="44" y="257">Query logs</text>
+      <text x="277" y="208">DNS events</text><text x="452" y="127">Rolling detector</text>
+      <text x="452" y="210">Behavior observer</text><text x="452" y="294">UDP reply correlation</text>
+      <text x="771" y="202">Flask dashboard</text>
+    </g>
+    <g fill="#436575" font-size="14">
+      <text x="44" y="160">Live UDP/53 or PCAP</text><text x="44" y="281">Resolver CSV or Windows</text>
+      <text x="277" y="231">Bounded queue</text><text x="452" y="150">Name checks and optional ML votes</text>
+      <text x="452" y="233">Tracks newly seen subdomains</text><text x="452" y="317">Response code, answers and time</text>
+      <text x="771" y="225">Findings and evidence</text><text x="771" y="246">Optional JSONL logs</text>
+    </g>
+  </g>
+</svg>

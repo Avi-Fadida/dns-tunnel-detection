@@ -1,0 +1,27 @@
+# Local data and captures
+/data/
+/captures/
+*.pcap
+*.pcapng
+*.etl
+*.evtx
+
+# Generated models and local telemetry
+/models/
+*.joblib
+*.pth
+*.jsonl
+*.log
+
+# Local Python and editor state
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

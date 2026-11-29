@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f6f8">
+    <title>DNS Sentinel · DNS Monitor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="dashboard">
+        <header class="sidebar">
+            <div class="brand">DNS Sentinel</div>
+            <nav class="view-nav" aria-label="Traffic views">
+                <button class="view-button" type="button" data-view="queries" aria-pressed="true">
+                    Recent queries
+                </button>
+                <button class="view-button" type="button" data-view="alerts" aria-pressed="false">
+                    Tunnel alerts
+                </button>
+                <button class="view-button" type="button" data-view="observations" aria-pressed="false" hidden>
+                    Behavior observations
+                </button>
+            </nav>
+            <select id="feedView" aria-label="Traffic view" hidden>
+                <option value="queries">Recent queries</option>
+                <option value="alerts">Tunnel alerts</option>
+                <option value="observations" disabled>Behavior observations</option>
+            </select>
+            <div class="sidebar-source">
+                <span class="sidebar-label">Capture source</span>
+                <span id="captureSource">Connecting…</span>
+                <span id="captureInterface"></span>
+            </div>
+        </header>
+
+        <main class="dashboard-main">
+            <header class="page-header">
+                <h1>DNS activity</h1>
+                <div class="connection">
+                    <span class="status-indicator" id="captureStatus" role="status" data-state="starting">Connecting</span>
+                    <span class="connection-age" id="captureAge"></span>
+                </div>
+            </header>
+
+            <dl class="summary" aria-label="Session summary">
+                <div class="summary-item">
+                    <dt>Queries captured</dt>
+                    <dd id="queryCount">—</dd>
+                </div>
+                <div class="summary-item">
+                    <dt>Tunnel alerts</dt>
+                    <dd id="alertCount">—</dd>
+                </div>
+                <div class="summary-item">
+                    <dt>Behavior observations</dt>
+                    <dd id="observationCount">—</dd>
+                    <dd class="summary-note" id="observationSummary"></dd>
+                </div>
+                <div class="summary-item">
+                    <dt>Processing delay</dt>
+                    <dd id="processingTime">—</dd>
+                </div>
+            </dl>
+
+            <p id="captureError" class="capture-error" role="alert"></p>
+            <p id="captureMetrics" class="capture-metrics"></p>
+
+            <section class="traffic-panel" aria-labelledby="feedHeading">
+                <header class="panel-header">
+                    <div class="panel-heading">
+                        <h2 id="feedHeading">Recent queries</h2>
+                        <span id="feedCount" class="feed-count">0 shown</span>
+                    </div>
+                    <button id="resetBtn" class="reset-btn" type="button">Clear feed</button>
+                </header>
+                <div class="table-container">
+                    <table id="trafficTable" data-layout="console">
+                        <thead>
+                            <tr>
+                                <th scope="col" class="query-column">Query name</th>
+                                <th scope="col" class="type-column">Type</th>
+                                <th scope="col" class="client-column">Client</th>
+                                <th scope="col" class="time-column">Time</th>
+                                <th scope="col" class="verdict-column">Verdict</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <tr id="emptyRow"><td colspan="5" class="empty-cell">Waiting for DNS queries…</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
